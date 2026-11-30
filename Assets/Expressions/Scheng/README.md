@@ -53,6 +53,39 @@
 | `scheng_origin_23.png` | `23_躺平.png` | 躺平 | 1536 × 1536 |
 | `scheng_origin_24.png` | `24_哇塞.png` | 哇塞 | 1536 × 1536 |
 
+## Chat
+
+原素材文件夹名：`夏珩_微信表情包_v1`（桌面）。按微信表情开放平台投稿规格重新绘制的一套聊天常用表情，24 张透明底 PNG，直接投稿用主图为 240 × 240。
+
+| 文件 | 表情 | 尺寸 |
+|---|---|---|
+| `scheng_chat_01.png` | 谢谢 | 1536 × 1536 |
+| `scheng_chat_02.png` | 对不起 | 1536 × 1536 |
+| `scheng_chat_03.png` | 早安 | 1536 × 1536 |
+| `scheng_chat_04.png` | 在吗 | 1536 × 1536 |
+| `scheng_chat_05.png` | 马上到 | 1536 × 1536 |
+| `scheng_chat_06.png` | 救命 | 1536 × 1536 |
+| `scheng_chat_07.png` | 收到 | 1536 × 1536 |
+| `scheng_chat_08.png` | 不行 | 1536 × 1536 |
+| `scheng_chat_09.png` | 等我 | 1536 × 1536 |
+| `scheng_chat_10.png` | 摸摸头 | 1536 × 1536 |
+| `scheng_chat_11.png` | 求表扬 | 1536 × 1536 |
+| `scheng_chat_12.png` | 饿了 | 1536 × 1536 |
+| `scheng_chat_13.png` | 睡不着 | 1536 × 1536 |
+| `scheng_chat_14.png` | 抱抱 | 1536 × 1536 |
+| `scheng_chat_15.png` | 伸懒腰 | 1536 × 1536 |
+| `scheng_chat_16.png` | 吃瓜 | 1536 × 1536 |
+| `scheng_chat_17.png` | 在学了 | 1536 × 1536 |
+| `scheng_chat_18.png` | 紧张 | 1536 × 1536 |
+| `scheng_chat_19.png` | 无辜 | 1536 × 1536 |
+| `scheng_chat_20.png` | 得意 | 1536 × 1536 |
+| `scheng_chat_21.png` | 护主 | 1536 × 1536 |
+| `scheng_chat_22.png` | 咬网线 | 1536 × 1536 |
+| `scheng_chat_23.png` | 尴尬 | 1536 × 1536 |
+| `scheng_chat_24.png` | 翻肚皮 | 1536 × 1536 |
+
+投稿规格文件（240 主图、120 缩略图、封面 240、图标 50、横幅 750 × 400）不随仓库保存，见桌面 `夏珩_微信表情包_v1/`。
+
 ## Comic
 
 | 文件 | 原始文件 | 表情 | 尺寸 |
