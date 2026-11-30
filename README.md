@@ -32,9 +32,9 @@ Lawlearn 的**艺术资源、角色档案、世界观设定与长篇作品**仓�
 
 《法典与火》（2026-11-25）· 夏依恩 · 紫发獬豸大小姐提着法典走过燃着的校园 · 1087 × 1447。[查看原图](Assets/Illustrations/夏依恩_法典与火.png)
 
-<a href="Assets/Illustrations/夏依恩_樱下.png"><img src="Assets/Illustrations/夏依恩_樱下.png" alt="夏依恩与男主单幅插画《樱下》" width="520"></a>
+<a href="Assets/Illustrations/作者与夏依恩_樱下.png"><img src="Assets/Illustrations/作者与夏依恩_樱下.png" alt="作者（Lynne Scheutie）与夏依恩单幅插画《樱下》" width="520"></a>
 
-《樱下》（2026-11-30）· 夏依恩、男主 · 樱枝掩映下，男主从身后扶住夏依恩 · 1049 × 1500。[查看原图](Assets/Illustrations/夏依恩_樱下.png)
+《樱下》（2026-11-30）· 作者（Lynne Scheutie）、夏依恩 · 樱枝掩映下，作者从身后扶住夏依恩 · 1049 × 1500。[查看原图](Assets/Illustrations/作者与夏依恩_樱下.png)
 
 > 当前内容最初整理自 [`QuotOS-Aurora-Lab/Lawlearn_Mac`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Mac)（commit `ef61355`），后续会继续补充世界观、表情包、四格漫画等内容。
 
