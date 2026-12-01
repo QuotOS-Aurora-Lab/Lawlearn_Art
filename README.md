@@ -36,6 +36,10 @@ Lawlearn 的**艺术资源、角色档案、世界观设定与长篇作品**仓�
 
 《樱下》（2026-11-30）· 作者（Lynne Scheutie）、夏依恩 · 樱枝掩映下，作者从身后扶住夏依恩 · 1049 × 1500。[查看原图](Assets/Illustrations/作者与夏依恩_樱下.png)
 
+<a href="Assets/Illustrations/夏珩_亚太银行千元钞.png"><img src="Assets/Illustrations/夏珩_亚太银行千元钞.png" alt="夏珩（兽形）单幅插画《亚太银行千元钞》" width="520"></a>
+
+《亚太银行千元钞》（2026-12-01）· 夏珩（兽形）· 夏珩作为亚太合作银行 1000 APU 壹仟圆钞票票面形象，眼角挂泪，票面背景为樱花、城堡与雪山，编号 AP0100001A · 1774 × 887。[查看原图](Assets/Illustrations/夏珩_亚太银行千元钞.png)
+
 > 当前内容最初整理自 [`QuotOS-Aurora-Lab/Lawlearn_Mac`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Mac)（commit `ef61355`），后续会继续补充世界观、表情包、四格漫画等内容。
 
 ## 长篇作品
