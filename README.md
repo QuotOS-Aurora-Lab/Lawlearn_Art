@@ -4,7 +4,7 @@ Lawlearn 的**艺术资源、角色档案、世界观设定与长篇作品**仓�
 
 这里集中存放与 Lawlearn 相关的角色立绘、头像、图标、品牌视觉、角色设定，以及世界观与独立创作，方便后续补充、整理和对外展示。
 
-[下载 Lawlearn](https://lawlearn-christmas-download.thrivingring5.chatgpt.site/)
+[下载 Lawlearn](https://quotos-aurora-lab.github.io/Lawlearn_Download/)
 
 ## 四格漫画
 
