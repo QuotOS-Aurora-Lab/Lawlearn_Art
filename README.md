@@ -4,6 +4,8 @@ Lawlearn 的**艺术资源、角色档案、世界观设定与长篇作品**仓�
 
 这里集中存放与 Lawlearn 相关的角色立绘、头像、图标、品牌视觉、角色设定，以及世界观与独立创作，方便后续补充、整理和对外展示。
 
+[下载 Lawlearn](https://lawlearn-christmas-download.thrivingring5.chatgpt.site/)
+
 ## 四格漫画
 
 <a href="Assets/Comics/【01_挂饰误会】/zh.png"><img src="Assets/Comics/【01_挂饰误会】/zh.png" alt="夏珩与夏依恩的四格漫画·中文版" width="720"></a>
