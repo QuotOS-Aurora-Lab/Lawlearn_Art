@@ -68,4 +68,14 @@ Scheng/
 
 夏珩的 10 张 Q 版兽形表情在 [`Assets/Expressions/Scheng/Moe/`](../Expressions/Scheng/Moe/)。
 
+## Eaue
+
+```text
+Eaue/
+├── Eaue_chibi.png           # 1086 × 1448 Q 版全身立绘（冬装）
+└── Eaue_settings.png        # 1086 × 1448 角色设定稿：正背三视图、面部/帽饰/靴/裙摆细节、配色
+```
+
+目前只收录设定稿与 Q 版全身立绘，`Eaue_master.png`、`Eaue_color.png`、`Eaue_ic.svg` 与 `../../Characters/` 下的角色档案尚未入库。
+
 新增角色时，先在本目录建同名文件夹，再在 `../../Characters/` 补角色档案。
