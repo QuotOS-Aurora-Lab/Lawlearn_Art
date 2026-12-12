@@ -42,6 +42,10 @@ Lawlearn 的**艺术资源、角色档案、世界观设定与长篇作品**仓�
 
 《亚太银行千元钞》（2026-12-01）· 夏珩（兽形）· 夏珩作为亚太合作银行 1000 APU 壹仟圆钞票票面形象，眼角挂泪，票面背景为樱花、城堡与雪山，编号 AP0100001A · 1774 × 887。[查看原图](Assets/Illustrations/夏珩_亚太银行千元钞.png)
 
+<a href="Assets/Illustrations/Eaue_冬夜礼拜堂.png"><img src="Assets/Illustrations/Eaue_冬夜礼拜堂.png" alt="Eaue 单幅插画《冬夜礼拜堂》" width="720"></a>
+
+《冬夜礼拜堂》（2026-12-12）· Eaue（冬装）· 紫藤色冬装回眸，礼拜堂彩窗与蜡烛在背景里泛着洋红的光 · 1672 × 941。[查看原图](Assets/Illustrations/Eaue_冬夜礼拜堂.png)
+
 > 当前内容最初整理自 [`QuotOS-Aurora-Lab/Lawlearn_Mac`](https://github.com/QuotOS-Aurora-Lab/Lawlearn_Mac)（commit `ef61355`），后续会继续补充世界观、表情包、四格漫画等内容。
 
 ## 长篇作品

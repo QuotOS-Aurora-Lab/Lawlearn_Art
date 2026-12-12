@@ -74,10 +74,10 @@ Scheng/
 Eaue/
 ├── Eaue_chibi.png           # 1086 × 1448 Q 版全身立绘（冬装）
 ├── Eaue_settings.png        # 1086 × 1448 角色设定稿：正背三视图、面部/帽饰/靴/裙摆细节、配色
-└── Skins/                   # 5 张透明背景换装立绘
+└── Skins/                   # 9 张换装立绘（01–05 透明背景，06–09 纯色底）
 ```
 
-[查看 Eaue 的五套换装立绘](Eaue/Skins/)。
+[查看 Eaue 的九套换装立绘](Eaue/Skins/)。
 
 `Eaue_master.png`、`Eaue_color.png`、`Eaue_ic.svg` 与 `../../Characters/` 下的角色档案尚未入库。
 
