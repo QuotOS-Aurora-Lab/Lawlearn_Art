@@ -15,6 +15,7 @@ Lawlearn 的原創角色、世界觀與作品集。這裡也保存應用程式�
 | 角色檔案 | 關於角色 |
 | --- | --- |
 | [Eaue](Characters/Eaue.md) | Eaue 的締造者、Eaue 的本體、Lawlearn 設計理念真正面向公眾的最終解釋人。暫定設定，另見[巫師服設定圖](Assets/Characters/Eaue/Eaue_wizard.png)。 |
+| [ウラ · Ura](Characters/Ura.md) | Eaue 的使魔。長著一對貓耳的糰子，睏了就攤成薄薄一片。 |
 | [謝辭希 · Cecil](Characters/Cecil.md) | 習慣稱你為「閣下」的英倫管家。即使打算挖苦你，也會先替你解決問題。 |
 | [伊詩雅 · Aetheria](Characters/Aetheria.md) | 嘴上不饒人的章魚女僕，總能在你最需要的時候出手。 |
 | [羅亙斯 · Nox](Characters/Nox.md) | 住在電腦裡的無性別資料幽靈。說話慢半拍，卻常常一句就說到點上。 |
